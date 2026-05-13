@@ -1,4 +1,4 @@
-# e2e-flow-tester
+# hmsoft-flow-tester
 
 > **실제 시니어 QA 테스터처럼** 웹앱을 직접 만져보면서 동작을 진단하는 Claude Code 플러그인.
 
@@ -25,7 +25,7 @@ Playwright MCP는 그냥 **도구**입니다. "이 버튼 눌러봐"라고 하�
 
 ```bash
 # Claude Code 안에서
-/plugin install C:\Users\201-B1\Desktop\e2e-flow-tester
+/plugin install C:\Users\201-B1\Desktop\hmsoft-flow-tester
 ```
 
 또는 Claude Code 설정에서 플러그인 디렉터리로 직접 등록.
@@ -86,7 +86,7 @@ artin 사이트 어디 깨진 데 없나 봐줘
 
 ## 설정
 
-`/plugin config e2e-flow-tester` 또는 `~/.claude/settings.json`에서:
+`/plugin config hmsoft-flow-tester` 또는 `~/.claude/settings.json`에서:
 
 | 설정 | 기본값 | 설명 |
 |------|-------|------|
@@ -107,7 +107,7 @@ artin 사이트 어디 깨진 데 없나 봐줘
 ## 디렉터리 구조
 
 ```
-e2e-flow-tester/
+hmsoft-flow-tester/
 ├── .claude-plugin/
 │   └── plugin.json          # 플러그인 메타 + Playwright MCP 자동 등록
 ├── commands/
