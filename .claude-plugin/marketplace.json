@@ -1,0 +1,15 @@
+{
+  "name": "e2e-flow-tester",
+  "owner": {
+    "name": "hongmuk",
+    "email": "wjdghdanr1@gmail.com",
+    "url": "https://github.com/hongmuk"
+  },
+  "plugins": [
+    {
+      "name": "e2e-flow-tester",
+      "source": ".",
+      "description": "실제 시니어 QA 테스터처럼 웹앱을 자율 탐색하며 동작을 진단하는 플러그인. 사이트 이름이나 URL만 던지면 알아서 접속해 화면을 보고 모든 기능을 시도한 뒤, 무엇이 깨졌고 왜 깨졌고 어떻게 고치는지까지 보고합니다."
+    }
+  ]
+}

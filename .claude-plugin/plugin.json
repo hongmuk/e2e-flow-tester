@@ -1,0 +1,54 @@
+{
+  "name": "e2e-flow-tester",
+  "version": "0.1.0",
+  "description": "실행 중인 웹앱을 사람처럼 자율 탐색하며 동작을 검증하는 플러그인. 사용자가 사이트 이름이나 URL만 던지면 알아서 접속해 화면을 보고 모든 기능을 시도해본 뒤, 무엇이 동작하고 무엇이 깨졌는지·왜 깨졌는지·어떻게 고치는지를 보고합니다.",
+  "author": {
+    "name": "wjdghdanr1",
+    "email": "wjdghdanr1@gmail.com"
+  },
+  "keywords": ["e2e", "qa", "playwright", "diagnostics", "auto-explore"],
+  "license": "MIT",
+  "commands": "./commands/",
+  "agents": "./agents/",
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "env": {
+        "PLAYWRIGHT_HEADLESS": "false"
+      }
+    }
+  },
+  "userConfig": {
+    "headless": {
+      "type": "boolean",
+      "title": "헤드리스 모드",
+      "description": "true면 브라우저 창 없이 실행. 사람이 직접 같이 보고 싶으면 false.",
+      "default": false
+    },
+    "default_timeout_ms": {
+      "type": "number",
+      "title": "기본 타임아웃 (ms)",
+      "description": "각 액션이 끝나기를 기다리는 최대 시간",
+      "default": 10000
+    },
+    "report_dir": {
+      "type": "string",
+      "title": "리포트/스크린샷 저장 경로",
+      "description": "진단 결과·실패 스크린샷을 저장할 디렉터리",
+      "default": "./e2e-reports"
+    },
+    "max_explore_depth": {
+      "type": "number",
+      "title": "탐색 최대 깊이",
+      "description": "메인에서 몇 단계까지 따라들어가서 탐색할지. 너무 크면 오래 걸림.",
+      "default": 3
+    },
+    "allow_destructive_actions": {
+      "type": "boolean",
+      "title": "파괴적 액션 허용",
+      "description": "false면 결제·회원가입·삭제·이메일발송 등은 사용자 확인 후에만 실행",
+      "default": false
+    }
+  }
+}
