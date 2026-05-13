@@ -8,8 +8,6 @@
   },
   "keywords": ["e2e", "qa", "playwright", "diagnostics", "auto-explore"],
   "license": "MIT",
-  "commands": "./commands/",
-  "agents": "./agents/",
   "mcpServers": {
     "playwright": {
       "command": "npx",
